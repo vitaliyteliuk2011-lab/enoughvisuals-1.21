@@ -3,7 +3,7 @@
     "minVersion":  "0.8",
     "package":  "fun.enoughvisuals.mixins",
     "compatibilityLevel":  "JAVA_21",
-    "mixins":  [
+    "mixins":  ["CritIndicatorMixin",
       "minecraft.client.WindowTitleMixin",
       "minecraft.client.KeyInputMixin",
       "minecraft.client.MinecraftClientRenderMixin",
